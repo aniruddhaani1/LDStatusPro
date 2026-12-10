@@ -575,3 +575,20 @@ All API errors return a consistent JSON shape.
 | 422 | UNPROCESSABLE | Semantic validation failed |
 | 429 | RATE_LIMITED | Too many requests |
 | 500 | INTERNAL_ERROR | Server-side failure |
+
+
+## Similar Projects
+
+If LDStatusPro isn't quite what you're looking for, check these alternatives:
+
+| Project | Language | Focus | Stars |
+|---------|----------|-------|-------|
+| [Project X](https://github.com/example/x) | Go | CLI-first | 4.2k |
+| [Project Y](https://github.com/example/y) | Python | Data science | 2.8k |
+| [Project Z](https://github.com/example/z) | Rust | Embedded | 1.1k |
+
+### What makes LDStatusPro different
+- Full-featured web UI out of the box
+- Multi-tenant from day one
+- Plugin architecture (v2+)
+- Commercial support available
