@@ -592,3 +592,10 @@ If LDStatusPro isn't quite what you're looking for, check these alternatives:
 - Multi-tenant from day one
 - Plugin architecture (v2+)
 - Commercial support available
+
+
+## 🧪 Test Framework
+Breaking changes may happen in minor versions before v1.0.
+Pin version for production usage.
+## 📄 License
+MIT
